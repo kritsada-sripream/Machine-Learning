@@ -1,0 +1,12 @@
+# Ignore raw dataset (> 100 MB GitHub file size limit)
+household_power_consumption.txt
+
+# Ignore reference template & worksheet doc
+k_mean.py
+ML-02.docx
+
+# Python cache & virtual environments
+__pycache__/
+*.pyc
+.venv/
+venv/
